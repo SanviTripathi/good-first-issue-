@@ -8,8 +8,11 @@
 Welcome! 👋🏼
 
 **Good First Issue** is an initiative to curate easy pickings from popular projects, so developers who've never contributed to open-source can get started quickly.
+This repository is best for developers who are new to open source as well as it is their first contribution with minimal setup.
 
-Open-source maintainers are always looking to get more people involved, but new developers generally think it's challenging to become a contributor. We believe getting developers to fix super-easy issues removes the barrier for future contributions. This is why Good First Issue exists.
+Open-source maintainers are always looking to get more people involved, but new developers generally think it's challenging to become a contributor.
+We believe getting developers to fix super-easy issues removes the barrier for future contributions. 
+<b>This is why Good First Issue exists.</b>
 
 ## Adding a new project
 
@@ -39,12 +42,13 @@ To contribute new features and changes to the website, you would want to run the
 
 1. Clone the project locally. Make sure you have Python 3 and a recent version of Node.js installed on your computer.
 
-2. Make a copy of the sample data files for your local app to use and rename them to the filename that the app expects. **This step is important, as the front-end app won't work without these data files.**
-
+2. Make a copy of the sample data files and rename them to the filenames expected by the app.  
+**Important:** The front-end app won't work without these data files.  
+Example:  
 ```bash
-$ cp data/generated.sample.json data/generated.json
-$ cp data/tags.sample.json data/tags.json
-```
+cp data/generated.sample.json data/generated.json
+cp data/tags.sample.json data/tags.json
+
 
 3. Build the front-end app and start the development server.
 
@@ -54,3 +58,4 @@ $ bun dev # start the development server
 ```
 
 The app should open in your browser.
+**Important:** ⚠️ Make sure to copy the sample data files before running the app.
